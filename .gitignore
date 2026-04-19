@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+
+output/
+detected_vehicles/
+Videos/
+
+yolo/yolov3.weights
+
+.sixth/

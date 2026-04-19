@@ -1,0 +1,14 @@
+# Vehicle Detection, Classification & Counting System
+# Based on: Nasaruddin et al., IEEE Access 2019
+#
+# Install with:  pip install -r requirements.txt
+
+# Core computer vision
+opencv-python>=4.5.0           # Main CV library (includes cv2.dnn for YOLOv3)
+opencv-contrib-python>=4.5.0   # Needed for bgsegm, extra modules
+
+# Numerical computing
+numpy>=1.21.0
+
+# (Optional) For GPU acceleration - uncomment if you have CUDA
+# opencv-python-headless       # Use instead of opencv-python on servers
